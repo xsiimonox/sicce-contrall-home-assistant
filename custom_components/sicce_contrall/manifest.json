@@ -1,11 +1,19 @@
 {
   "domain": "sicce_contrall",
   "name": "Sicce ContrAll",
-  "codeowners": ["@xsiimonox"],
+  "codeowners": [
+    "@xsiimonox"
+  ],
   "config_flow": true,
   "integration_type": "device",
   "iot_class": "cloud_polling",
-  "requirements": ["aiohttp>=3.9.0"],
-  "version": "0.3.0",
-  "dependencies": ["http", "frontend", "panel_custom"]
+  "requirements": [
+    "aiohttp>=3.9.0"
+  ],
+  "version": "0.4.0",
+  "dependencies": [
+    "http",
+    "frontend",
+    "panel_custom"
+  ]
 }
