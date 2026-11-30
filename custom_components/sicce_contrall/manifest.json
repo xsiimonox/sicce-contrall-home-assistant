@@ -14,8 +14,6 @@
   "integration_type": "device",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/xsiimonox/sicce-contrall-home-assistant/issues",
-  "requirements": [
-    "aiohttp>=3.9.0"
-  ],
+  "requirements": [],
   "version": "0.4.0"
 }
